@@ -1,0 +1,20 @@
+# Dependencies
+frontend/node_modules/
+
+# Build
+frontend/dist/
+
+# Go
+backend/*.exe
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+*.local

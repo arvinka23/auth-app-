@@ -1,0 +1,27 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  background: #2d2d2d;
+  color: #fff;
+}
+
+.header-link {
+  color: #fff;
+  margin: 0 0.5rem;
+}
+
+.header-link:hover {
+  text-decoration: underline;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-name {
+  margin-right: 0.25rem;
+}
